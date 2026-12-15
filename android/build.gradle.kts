@@ -1,3 +1,5 @@
+extra.set("ffmpegKitPackage", "https-gpl")
+
 allprojects {
     repositories {
         google()

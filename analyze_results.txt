@@ -1,0 +1,4 @@
+﻿Analyzing video_creater_using_image_and_audio...                
+
+warning - The asset file 'assets/app_logo.png' doesn't exist - pubspec.yaml:68:7 - asset_does_not_exist
+
